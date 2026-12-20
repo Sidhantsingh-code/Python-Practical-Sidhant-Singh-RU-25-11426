@@ -1,0 +1,10 @@
+2026-12-01 09:00:00 INFO User login successful
+2026-12-02 09:01:00 WARNING Database connection established
+2026-12-03 09:02:00 ERROR Disk space running low
+2026-12-04 09:03:00 INFO Invalid password attempt
+2026-12-05 09:04:00 WARNING Backup completed successfully
+2026-12-06 09:05:00 ERROR Network timeout
+2026-12-07 09:06:00 INFO Application started
+2026-12-08 09:07:00 WARNING File upload completed
+2026-12-09 09:08:00 ERROR Payment service unavailable
+2026-12-10 09:09:00 INFO Cache refreshed
